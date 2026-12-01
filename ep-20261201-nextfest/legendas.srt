@@ -1,0 +1,88 @@
+1
+00:00:00,600 --> 00:00:06,919
+Fala, galera! A Steam simplesmente cancelou um evento inteiro. Não adiou, não. Cancelou.
+
+2
+00:00:07,169 --> 00:00:10,342
+E o motivo é que tem jogo demais chegando na loja. Sério.
+
+3
+00:00:10,942 --> 00:00:16,931
+Pra quem não conhece: o Steam Next Fest é aquele festival de demos grátis, de jogos que ainda nem saíram.
+
+4
+00:00:17,181 --> 00:00:22,541
+Acontece algumas vezes por ano, e é a vitrine mais importante pra muito estúdio pequeno.
+
+5
+00:00:22,791 --> 00:00:27,990
+A edição de fevereiro ia rolar de vinte e dois de fevereiro a primeiro de março de 2027.
+
+6
+00:00:28,240 --> 00:00:36,160
+Aí, na noite de trinta de novembro, a Valve soltou um aviso pros desenvolvedores: essa edição não vai mais acontecer.
+
+7
+00:00:36,760 --> 00:00:39,080
+E por quê? A Valve deu três motivos.
+
+8
+00:00:39,330 --> 00:00:47,442
+Um: chegou tanto jogo, demo e DLC que a revisão da loja ficou com atrasos grandes. E piora sempre antes de cada Next Fest.
+
+9
+00:00:47,692 --> 00:00:54,332
+Dois: o festival cresceu tanto que precisa ser repensado, inclusive o jeito de mostrar os jogos pra você.
+
+10
+00:00:54,582 --> 00:01:00,582
+E três: quem tá entrando agora como desenvolvedor na Steam tá esperando mais que o normal pra ser aprovado.
+
+11
+00:01:01,182 --> 00:01:05,102
+Tem gente na internet já apontando o dedo pra enxurrada de jogos feitos com IA…
+
+12
+00:01:05,352 --> 00:01:11,192
+Mas, justiça seja feita: no aviso, a Valve não fala em IA. Ela fala em volume.
+
+13
+00:01:11,792 --> 00:01:17,152
+E quem tinha se inscrito pra fevereiro? Foi tirado automaticamente, e já pode se inscrever pra próxima.
+
+14
+00:01:17,402 --> 00:01:21,888
+A próxima é em junho, de quatorze a vinte e um de junho de 2027.
+
+15
+00:01:22,138 --> 00:01:26,058
+Só que tem uma pegadinha: o festival é só pra jogo que ainda não saiu.
+
+16
+00:01:26,308 --> 00:01:33,001
+Então quem ia lançar antes de junho vai ter que escolher: lança logo e perde o festival, ou segura o jogo mais uns meses.
+
+17
+00:01:33,251 --> 00:01:41,251
+A Valve também adiou uma conversa com os desenvolvedores que tava marcada pra oito de dezembro, e prometeu novidades no começo de 2027.
+
+18
+00:01:41,851 --> 00:01:51,131
+E o que muda pra quem joga? A Valve diz que, nos próximos festivais, a loja vai te mostrar recomendações personalizadas desde o primeiro dia…
+
+19
+00:01:51,381 --> 00:01:55,802
+…mas guardando um pouco de sorteio, pra jogo pequeno ainda ter chance de aparecer.
+
+20
+00:01:56,402 --> 00:02:01,122
+Sinceramente? Dói pro dev pequeno que planejou o ano inteiro em cima de fevereiro.
+
+21
+00:02:01,372 --> 00:02:05,772
+Mas se for pra arrumar a fila e o festival voltar melhor, talvez valha a pena.
+
+22
+00:02:06,022 --> 00:02:13,222
+E você? Já achou algum jogo bom numa demo do Next Fest? Me conta aqui nos comentários. Valeu, e até a próxima!
+
