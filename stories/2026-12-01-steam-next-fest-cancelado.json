@@ -1,0 +1,310 @@
+{
+ "slug": "steam-next-fest-cancelado",
+ "title": "Cancelaram o Next Fest",
+ "thumb_text": "Cancelaram o Next Fest",
+ "channel": "A Peça que Faltava",
+ "format": "pixel",
+ "avatar": {
+  "hairstyle": "shaved",
+  "beard": "full",
+  "glasses": "aviator",
+  "thick_brows": true,
+  "skin": [
+   196,
+   140,
+   104
+  ],
+  "hair": [
+   26,
+   20,
+   18
+  ],
+  "shirt": [
+   24,
+   24,
+   30
+  ],
+  "top": "zip",
+  "accent": [
+   255,
+   70,
+   160
+  ],
+  "headset": true
+ },
+ "voice": {
+  "provider": "speko-cartesia",
+  "voice_clone_id": "vc_7f48589f1c174050",
+  "provider_voice_id": "7d0a1565-4f11-4be6-8f32-3ac8a6c80c28"
+ },
+ "youtube": {
+  "title": "A Steam cancelou o Next Fest de fevereiro (e o motivo é jogo demais)",
+  "description": "Sabe aquele festival de demos grátis da Steam onde você acha jogo indie bom antes de todo mundo? O de fevereiro de 2027 não vai mais existir.\n\nNa noite de 30 de novembro de 2026, a Valve avisou os desenvolvedores que cancelou o Steam Next Fest marcado para 22 de fevereiro a 1º de março de 2027. Não foi adiado: foi cancelado. Os motivos, segundo a Valve: a quantidade de jogos, demos e DLCs atrasou bastante a revisão da loja (e piora antes de cada Next Fest), o festival cresceu tanto que precisa ser repensado, e novos desenvolvedores estão esperando mais que o normal para entrar na Steam. Quem estava inscrito foi removido automaticamente e pode se inscrever para a edição de 14 a 21 de junho de 2027, mas o festival é só para jogos não lançados. A Valve também adiou um bate-papo com desenvolvedores marcado para 8 de dezembro e prometeu novidades no início de 2027.\n\nVídeo de notícia com apresentador em pixel art; a voz é a do João Pedro, recriada por IA. Não usamos imagens dos jogos nem da Steam; os cenários são ilustrações originais.\n\nFontes:\nhttps://www.ggrecon.com/articles/steam-next-fest-february-2027-cancelled/\nhttps://hwbusters.com/news/valve-cancels-februarys-steam-next-fest-as-demo-reviews-and-developer-sign-ups-pile-up/\nhttps://tbreak.com/steam-next-fest-february-2027-cancelled/\n\nE você: já achou algum jogo bom numa demo do Next Fest?\n\n#steam #nextfest #valve #indie #games",
+  "tags": [
+   "steam",
+   "steam next fest",
+   "next fest",
+   "valve",
+   "next fest cancelado",
+   "jogos indie",
+   "demos",
+   "pc gamer",
+   "notícias de games",
+   "games"
+  ],
+  "short_title": "A Steam cancelou o Next Fest de fevereiro #shorts",
+  "short_description": "A Valve cancelou o Steam Next Fest de fevereiro de 2027: tem jogo demais na fila de revisão. O próximo é em junho. Apresentador em pixel art com a voz do João Pedro recriada por IA.\n\n#shorts #steam #nextfest #indie",
+  "pinned_comment": "O que mais me pegou: quem ia lançar antes de junho agora tem que escolher entre lançar logo ou esperar o festival. Se você fosse dev, o que faria? E qual o melhor jogo que você já achou numa demo do Next Fest?"
+ },
+ "fontes": [
+  "https://www.ggrecon.com/articles/steam-next-fest-february-2027-cancelled/",
+  "https://hwbusters.com/news/valve-cancels-februarys-steam-next-fest-as-demo-reviews-and-developer-sign-ups-pile-up/",
+  "https://tbreak.com/steam-next-fest-february-2027-cancelled/"
+ ],
+ "pronounce": [
+  [
+   "Next Fest",
+   "Nékst Fést"
+  ],
+  [
+   "Steam",
+   "Stím"
+  ],
+  [
+   "Valve",
+   "Válv"
+  ],
+  [
+   "DLC",
+   "dê éle cê"
+  ],
+  [
+   "indie",
+   "índi"
+  ]
+ ],
+ "scenes": [
+  {
+   "bg": "neon",
+   "lines": [
+    {
+     "text": "Fala, galera! A Steam simplesmente cancelou um evento inteiro. Não adiou, não. Cancelou.",
+     "show": {
+      "title": "CANCELADO",
+      "sub": "Steam Next Fest de fevereiro"
+     },
+     "sfx": "buzz",
+     "sfx_at": 2.6
+    },
+    {
+     "text": "E o motivo é que tem jogo demais chegando na loja. Sério.",
+     "show": {
+      "pill": "jogo demais na fila"
+     }
+    }
+   ]
+  },
+  {
+   "bg": "news",
+   "lines": [
+    {
+     "text": "Pra quem não conhece: o Steam Next Fest é aquele festival de demos grátis, de jogos que ainda nem saíram.",
+     "show": {
+      "big": "Steam Next Fest",
+      "sub": "demos grátis de jogos inéditos"
+     },
+     "sfx": "pop",
+     "sfx_at": 0.3
+    },
+    {
+     "text": "Acontece algumas vezes por ano, e é a vitrine mais importante pra muito estúdio pequeno.",
+     "show": {
+      "pill": "vitrine dos indies"
+     }
+    },
+    {
+     "text": "A edição de fevereiro ia rolar de vinte e dois de fevereiro a primeiro de março de 2027.",
+     "show": {
+      "big": "22/02 a 01/03",
+      "sub": "edição de 2027"
+     }
+    },
+    {
+     "text": "Aí, na noite de trinta de novembro, a Valve soltou um aviso pros desenvolvedores: essa edição não vai mais acontecer.",
+     "show": {
+      "pill": "aviso de 30/11"
+     },
+     "sfx": "buzz",
+     "sfx_at": 1.0
+    }
+   ]
+  },
+  {
+   "bg": "stats",
+   "lines": [
+    {
+     "text": "E por quê? A Valve deu três motivos.",
+     "show": {
+      "title": "OS 3 MOTIVOS",
+      "sub": "segundo a própria Valve"
+     },
+     "sfx": "chime",
+     "sfx_at": 0.5
+    },
+    {
+     "text": "Um: chegou tanto jogo, demo e DLC que a revisão da loja ficou com atrasos grandes. E piora sempre antes de cada Next Fest.",
+     "show": {
+      "list": [
+       "1. revisão atrasada",
+       "2. festival grande demais",
+       "3. fila de novos devs"
+      ]
+     }
+    },
+    {
+     "text": "Dois: o festival cresceu tanto que precisa ser repensado, inclusive o jeito de mostrar os jogos pra você.",
+     "show": {
+      "pill": "festival vai mudar"
+     }
+    },
+    {
+     "text": "E três: quem tá entrando agora como desenvolvedor na Steam tá esperando mais que o normal pra ser aprovado.",
+     "show": {
+      "pill": "novos devs na fila"
+     }
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "lines": [
+    {
+     "text": "Tem gente na internet já apontando o dedo pra enxurrada de jogos feitos com IA…",
+     "show": {
+      "pill": "culpa da IA?"
+     }
+    },
+    {
+     "text": "Mas, justiça seja feita: no aviso, a Valve não fala em IA. Ela fala em volume.",
+     "show": {
+      "compare": [
+       "o que dizem: IA",
+       "o que a Valve diz: volume"
+      ]
+     },
+     "sfx": "boing",
+     "sfx_at": 1.5
+    }
+   ]
+  },
+  {
+   "bg": "news",
+   "lines": [
+    {
+     "text": "E quem tinha se inscrito pra fevereiro? Foi tirado automaticamente, e já pode se inscrever pra próxima.",
+     "show": {
+      "pill": "inscrição migra pra junho"
+     }
+    },
+    {
+     "text": "A próxima é em junho, de quatorze a vinte e um de junho de 2027.",
+     "show": {
+      "big": "14 a 21/06",
+      "sub": "próximo Next Fest"
+     },
+     "sfx": "chime",
+     "sfx_at": 0.5
+    },
+    {
+     "text": "Só que tem uma pegadinha: o festival é só pra jogo que ainda não saiu.",
+     "show": {
+      "pill": "só jogo inédito"
+     }
+    },
+    {
+     "text": "Então quem ia lançar antes de junho vai ter que escolher: lança logo e perde o festival, ou segura o jogo mais uns meses.",
+     "show": {
+      "compare": [
+       "lançar agora",
+       "esperar junho"
+      ]
+     },
+     "sfx": "buzz",
+     "sfx_at": 1.0
+    },
+    {
+     "text": "A Valve também adiou uma conversa com os desenvolvedores que tava marcada pra oito de dezembro, e prometeu novidades no começo de 2027.",
+     "show": {
+      "pill": "novidades no início de 2027"
+     }
+    }
+   ]
+  },
+  {
+   "bg": "stats",
+   "lines": [
+    {
+     "text": "E o que muda pra quem joga? A Valve diz que, nos próximos festivais, a loja vai te mostrar recomendações personalizadas desde o primeiro dia…",
+     "show": {
+      "pill": "recomendação desde o 1º dia"
+     }
+    },
+    {
+     "text": "…mas guardando um pouco de sorteio, pra jogo pequeno ainda ter chance de aparecer.",
+     "show": {
+      "pill": "um pouco de sorte"
+     }
+    }
+   ]
+  },
+  {
+   "bg": "neon",
+   "lines": [
+    {
+     "text": "Sinceramente? Dói pro dev pequeno que planejou o ano inteiro em cima de fevereiro.",
+     "show": {
+      "pill": "dói pro indie"
+     }
+    },
+    {
+     "text": "Mas se for pra arrumar a fila e o festival voltar melhor, talvez valha a pena.",
+     "show": {
+      "compare": [
+       "dor agora",
+       "festival melhor?"
+      ]
+     }
+    },
+    {
+     "text": "E você? Já achou algum jogo bom numa demo do Next Fest? Me conta aqui nos comentários. Valeu, e até a próxima!",
+     "show": {
+      "title": "E você?",
+      "sub": "já achou um jogo bom no Next Fest?"
+     },
+     "hold": 1.0
+    }
+   ]
+  }
+ ],
+ "short": [
+  0,
+  1,
+  2,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  13,
+  14,
+  15,
+  21
+ ],
+ "thumb_lines": [
+  "Steam cancelou",
+  "o Next Fest",
+  "de fevereiro"
+ ]
+}
