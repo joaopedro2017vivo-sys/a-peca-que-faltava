@@ -1,0 +1,290 @@
+{
+ "slug": "twitch-ceo-sai",
+ "title": "O chefe da Twitch vai sair",
+ "thumb_text": "O chefe da Twitch vai sair",
+ "channel": "A Peça que Faltava",
+ "format": "pixel",
+ "avatar": {
+  "hairstyle": "shaved",
+  "beard": "full",
+  "glasses": "aviator",
+  "thick_brows": true,
+  "skin": [
+   196,
+   140,
+   104
+  ],
+  "hair": [
+   26,
+   20,
+   18
+  ],
+  "shirt": [
+   24,
+   24,
+   30
+  ],
+  "top": "zip",
+  "accent": [
+   255,
+   70,
+   160
+  ],
+  "headset": true
+ },
+ "voice": {
+  "provider": "speko-cartesia",
+  "voice_clone_id": "vc_7f48589f1c174050",
+  "provider_voice_id": "7d0a1565-4f11-4be6-8f32-3ac8a6c80c28"
+ },
+ "youtube": {
+  "title": "O chefe da Twitch tá saindo… pra fazer mais live",
+  "description": "Imagina ser o chefe de uma das maiores plataformas de live do mundo… e sair pra fazer mais live. Foi isso que aconteceu.\n\nEm 2 de dezembro de 2026, Dan Clancy anunciou num post no blog da Twitch, chamado \"Thank you, Twitch\", que vai deixar o cargo de CEO. Ele está na Twitch desde 2019, foi presidente da empresa e virou CEO no começo de 2023: foram quase quatro anos no comando. Ainda não tem substituto: ele fica até a Twitch (que é da Amazon) escolher a próxima pessoa. Os motivos que ele deu: quer explorar o papel da tecnologia na sociedade e fazer mais lives no próprio canal, o DJClancy. No período dele, a Twitch passou por cortes grandes, como as mais de 500 demissões de janeiro de 2024.\n\nVídeo de notícia com apresentador em pixel art; a voz é a do João Pedro, recriada por IA. Não usamos imagens da Twitch nem de streamers; os cenários são ilustrações originais.\n\nFontes:\nhttps://www.pcgamer.com/hardware/streaming/twitch-ceo-dan-clancy-is-stepping-down/\nhttps://gamerant.com/twitch-ceo-dan-clancy-resigns/\nhttps://www.ibtimes.co.uk/dan-clancy-step-down-twitch-ceo-streaming-1836409\n\nE você: assiste mais live na Twitch, no YouTube ou no Kick?\n\n#twitch #streaming #lives #games #tecnologia",
+  "tags": [
+   "twitch",
+   "dan clancy",
+   "ceo da twitch",
+   "twitch ceo",
+   "streaming",
+   "lives",
+   "amazon",
+   "notícias de games",
+   "games",
+   "tecnologia"
+  ],
+  "short_title": "O CEO da Twitch vai sair (pra fazer mais live) #shorts",
+  "short_description": "Dan Clancy anunciou em 2/12 que vai deixar o cargo de CEO da Twitch depois de quase 4 anos. Quer fazer mais live. Apresentador em pixel art com a voz do João Pedro recriada por IA.\n\n#shorts #twitch #streaming #lives",
+  "pinned_comment": "O que mais me pegou: o cara sai do comando da Twitch justamente pra fazer mais live. Quem você acha que devia ser o próximo CEO? E você assiste mais na Twitch, no YouTube ou no Kick?"
+ },
+ "fontes": [
+  "https://www.pcgamer.com/hardware/streaming/twitch-ceo-dan-clancy-is-stepping-down/",
+  "https://gamerant.com/twitch-ceo-dan-clancy-resigns/",
+  "https://www.ibtimes.co.uk/dan-clancy-step-down-twitch-ceo-streaming-1836409"
+ ],
+ "pronounce": [
+  [
+   "Twitch",
+   "Tuítch"
+  ],
+  [
+   "Clancy",
+   "Clénci"
+  ],
+  [
+   "DJClancy",
+   "Di Jêi Clénci"
+  ],
+  [
+   "Kick",
+   "Kíque"
+  ],
+  [
+   "CEO",
+   "ci í ôu"
+  ]
+ ],
+ "scenes": [
+  {
+   "bg": "neon",
+   "lines": [
+    {
+     "text": "Fala, galera! O chefe da Twitch tá saindo do cargo. E sabe o que ele quer fazer agora? Mais live.",
+     "show": {
+      "title": "TCHAU, CEO",
+      "sub": "o chefe da Twitch vai sair"
+     },
+     "sfx": "buzz",
+     "sfx_at": 1.6
+    },
+    {
+     "text": "É sério. O cara comandava a plataforma… e agora quer ser streamer.",
+     "show": {
+      "pill": "de CEO a streamer"
+     },
+     "sfx": "boing",
+     "sfx_at": 1.2
+    }
+   ]
+  },
+  {
+   "bg": "news",
+   "lines": [
+    {
+     "text": "O nome dele é Dan Clancy. Ele anunciou a saída no dia dois de dezembro, num post no blog da Twitch.",
+     "show": {
+      "big": "02/12",
+      "sub": "post \"Thank you, Twitch\""
+     },
+     "sfx": "pop",
+     "sfx_at": 0.3
+    },
+    {
+     "text": "O título do post? \"Obrigado, Twitch\". Simples assim.",
+     "show": {
+      "pill": "\"Thank you, Twitch\""
+     }
+    },
+    {
+     "text": "Ele chegou na Twitch em 2019, foi presidente da empresa, e virou CEO no começo de 2023.",
+     "show": {
+      "list": [
+       "2019: chega na Twitch",
+       "presidente da empresa",
+       "2023: vira CEO"
+      ]
+     }
+    },
+    {
+     "text": "Ou seja: quase quatro anos no comando.",
+     "show": {
+      "big": "~4 anos",
+      "sub": "como CEO"
+     },
+     "sfx": "chime",
+     "sfx_at": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "stats",
+   "lines": [
+    {
+     "text": "E por que sair? Ele deu dois motivos.",
+     "show": {
+      "title": "OS 2 MOTIVOS",
+      "sub": "segundo o próprio Clancy"
+     },
+     "sfx": "chime",
+     "sfx_at": 0.5
+    },
+    {
+     "text": "Um: ele quer explorar o papel da tecnologia na sociedade.",
+     "show": {
+      "list": [
+       "1. tecnologia e sociedade",
+       "2. mais live"
+      ]
+     }
+    },
+    {
+     "text": "Dois: quer fazer live com mais frequência, no canal dele, o DJClancy.",
+     "show": {
+      "pill": "canal DJClancy"
+     }
+    },
+    {
+     "text": "E, olha, ele já fazia live como CEO. Agora vai ter mais tempo pra isso.",
+     "show": {
+      "pill": "CEO que fazia live"
+     }
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "lines": [
+    {
+     "text": "Mas calma, ele não sai amanhã. Ainda não tem substituto.",
+     "show": {
+      "pill": "sem substituto"
+     },
+     "sfx": "thud",
+     "sfx_at": 0.8
+    },
+    {
+     "text": "Ele fica no cargo até a Twitch, que é da Amazon, escolher a próxima pessoa.",
+     "show": {
+      "compare": [
+       "hoje: Clancy",
+       "depois: ???"
+      ]
+     }
+    },
+    {
+     "text": "Então quem vai ser o próximo chefe da Twitch? Ninguém sabe ainda.",
+     "show": {
+      "big": "???",
+      "sub": "próximo CEO"
+     },
+     "sfx": "boing",
+     "sfx_at": 1.5
+    }
+   ]
+  },
+  {
+   "bg": "news",
+   "lines": [
+    {
+     "text": "E não foi um período tranquilo, viu. Teve corte pesado.",
+     "show": {
+      "pill": "período agitado"
+     }
+    },
+    {
+     "text": "Em janeiro de 2024, por exemplo, a Twitch demitiu mais de quinhentas pessoas.",
+     "show": {
+      "big": "500+",
+      "sub": "demissões em jan/2024"
+     },
+     "sfx": "buzz",
+     "sfx_at": 1.0
+    },
+    {
+     "text": "E quem assumir já chega com muita coisa pra resolver.",
+     "show": {
+      "pill": "muita coisa pra resolver"
+     }
+    }
+   ]
+  },
+  {
+   "bg": "neon",
+   "lines": [
+    {
+     "text": "Sinceramente? Achei bonito. Sair do topo pra fazer o que a plataforma existe pra fazer: live.",
+     "show": {
+      "pill": "achei bonito"
+     }
+    },
+    {
+     "text": "E agora fico curioso pra ver quem vai sentar nessa cadeira.",
+     "show": {
+      "compare": [
+       "sai o CEO",
+       "entra quem?"
+      ]
+     }
+    },
+    {
+     "text": "E você? Assiste mais live na Twitch, no YouTube ou no Kick? Me conta aqui nos comentários. Valeu, e até a próxima!",
+     "show": {
+      "title": "E você?",
+      "sub": "Twitch, YouTube ou Kick?"
+     },
+     "hold": 1.0
+    }
+   ]
+  }
+ ],
+ "short": [
+  0,
+  1,
+  2,
+  4,
+  5,
+  6,
+  7,
+  8,
+  10,
+  11,
+  12,
+  13,
+  14,
+  18
+ ],
+ "thumb_lines": [
+  "O chefe da Twitch",
+  "vai sair",
+  "(pra fazer live)"
+ ]
+}
