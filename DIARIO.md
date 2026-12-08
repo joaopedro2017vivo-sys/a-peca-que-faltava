@@ -91,3 +91,12 @@
 - Voz: clonada do dono (Speko/Cartesia), 18 falas, 90,1 s. pixel.py: QA OK de primeira (97,8 s; short 80,2 s; −14,8/−14,9 LUFS). Folhas e thumb conferidas: avatar pixel em tudo, nada cortado.
 - Branch videos: ep-20261208-tga (commit normal por cima).
 - Metricool: YouTube vídeo hoje 20:00 (uuid 3230594499746220569, thumb + 1º comentário), Short amanhã 12:00 (uuid -1551434004746449852), TikTok amanhã 13:00 (uuid 5404958849653557574, isAigc). Mídia baixada (static.metricool.com) nos três. Instagram não conectado → sem Reel. As falas evitam "amanhã" (dizem "quarta, dia nove") para o Short/TikTok de 9/12 continuarem corretos.
+
+## 2026-12-08 (2ª execução, 20:40) — pedido do dono: retenção + vídeo extra
+- Dono pediu: vídeos sempre com a novidade mais forte, estudar psicologia da atenção (ele chamou de "engenharia social") e postar outro vídeo hoje, com vídeo e Short saindo juntos.
+- ROTINA.md: nova seção "RETENÇÃO E ESCOLHA DE TEMA" (pontuação de notícia, loops gancho/intensificador/reengate/entrega, quebra de padrão, Short autônomo, títulos honestos) e regra nova: vídeo, Short e TikTok no MESMO horário.
+- Tema: lista "3 coisas de graça essa semana". Marathon grátis 8–15/12 (mixed-news, thegamepost, altchar, gameriv); Minecraft Deep Freeze em 8/12 (minecraft.net, keengamer, talkesport, minecraft-mp); Path of Exile 2 F2P em 11/12 (Steam, rpgsite, keengamer, beebom, gematsu). De fora (fonte única/conflito): preço do Marathon (US$ 40), assinatura online no console, horário exato, zumbi que joga bolas de gelo, classe Shadow, liga nova.
+- Loops: gancho (fala 0: "3 de graça… uma era paga", fecha na fala 12–13); intensificador (fala 1: "a primeira já liberou hoje"); contagem 3→2→1 segura até o fim; reengate (fala 11, ~55%: "lembra que uma era paga?"); entrega (falas 12–13) e opinião (17) antes da pergunta final.
+- Voz clonada (Speko/Cartesia), 19 falas, 92,1 s. pixel.py QA OK (100,3 s; short 75,7 s; −14,7 LUFS). Na folha, o compare "8/12 vs 15/12" parecia disputa → troquei por big "8 a 15/12" e gerei de novo (QA OK).
+- Branch videos: ep-20261208-gratis.
+- Metricool (todos 08/12 21:15, juntos): YouTube vídeo (uuid 8947687501024939074, thumb + 1º comentário), Short (uuid -6803626285148976816), TikTok (uuid 8462000881532423199, isAigc). Mídia baixada (static.metricool.com) nos três. O Short/TikTok do Game Awards continuam agendados pra 9/12 12:00/13:00.

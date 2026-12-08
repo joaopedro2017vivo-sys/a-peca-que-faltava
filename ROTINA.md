@@ -12,6 +12,50 @@
 - As seções abaixo sobre bonecos/cenários/humanizado valem só como referência do motor antigo; o tom humanizado
   (conversa, frases curtas, sem clichês de IA) vale também para o apresentador pixel.
 
+## RETENÇÃO E ESCOLHA DE TEMA (decisão do dono, 08/12/2026 — vale para TODOS os episódios)
+
+O dono quer vídeos que prendam a atenção do começo ao fim e sempre com a novidade mais forte do momento.
+Base: psicologia da atenção usada por criadores (efeito Zeigarnik / "loops abertos", lacuna de curiosidade,
+quebra de padrão). Tudo com honestidade: o vídeo SEMPRE entrega o que o título e o gancho prometem (isca sem
+entrega derruba a retenção e o YouTube pune).
+
+### Escolher a notícia (pesquisar em pt e en, notícias das últimas 24–72 h)
+- Pontuar cada candidata e ficar com a maior: (1) **benefício direto para quem assiste** (de graça, lançou hoje,
+  prazo acabando, muda o preço) ; (2) **quantos sites grandes estão falando** (3+ = em alta) ; (3) **tem uma virada**
+  (algo que o público não espera) ; (4) público brasileiro se importa (jogo popular no Brasil, preço em real, horário de Brasília).
+- Vários fatos pequenos da mesma semana podem virar uma lista ("3 coisas de graça essa semana"): formato de contagem
+  regressiva segura bem porque o público espera o número 1.
+- Notícia que vence em poucos dias: dizer a data por extenso ("até terça, dia quinze"), nunca "amanhã"/"hoje" em fala
+  que vai pro Short do dia seguinte.
+
+### Estrutura do roteiro (loops)
+1. **Gancho (fala 1, até ~3 s)**: abre uma pergunta que o vídeo responde. Mostra o resultado e segura o "como/qual".
+   Nada de "Fala, galera" antes do gancho (o cumprimento, se tiver, vem depois ou some). Primeira palavra já é conteúdo.
+   Nunca entregar a resposta na fala 1.
+2. **Intensificador (fala 2, antes de 15 s)**: deixa a mesma pergunta mais urgente: um prazo, um número, "e um deles…".
+3. **Reengate (fala no meio, 35–60% do vídeo)**: abre uma pergunta NOVA ou retoma uma promessa do gancho
+   ("lembra que eu falei que…?"). Nunca repetir o gancho com outras palavras.
+4. **Entrega (fim)**: fecha o gancho. A pergunta pro comentário vem DEPOIS da entrega, nunca no lugar dela.
+- Nunca deixar um trecho sem pergunta aberta. Fechar um loop só depois de abrir o próximo.
+- Quebra de padrão a cada ~10–15 s: troca de cenário (`bg`), número grande (`big`), sfx curto, mudança de ritmo
+  (frase curtíssima depois de uma média). Uma quebra por fala no máximo, senão vira barulho.
+- Falas curtas (até ~20 palavras), uma ideia por fala, nenhuma informação "de enciclopédia" que não mude nada pro público.
+- Opinião sincera e leve do apresentador perto do fim (o público comenta mais quando discorda).
+- Antes de gerar, escrever no DIARIO a lista de loops: o que abre, em que fala abre, em que fala fecha.
+
+### Short
+- O Short tem que funcionar sozinho: gancho na fala 0, mesma promessa, entrega antes de acabar. Cortar o meio, não o fim.
+- Alvo 45–75 s. Última fala forte (a entrega ou a opinião), sem "valeu, até a próxima" arrastado.
+- Título do Short com a palavra-chave que as pessoas buscam (nome do jogo + o que aconteceu).
+
+### Título e thumb
+- Título = a pergunta do gancho, sem entregar a resposta, e verdadeiro. Até ~60 caracteres.
+- Thumb: no máximo 3 linhas curtas, uma ideia, nada que o vídeo não mostre.
+
+### Publicação (decisão do dono, 08/12/2026)
+- **Vídeo longo, Short e TikTok saem JUNTOS, no mesmo horário** (substitui "Short amanhã 12:00 / TikTok 13:00" do passo 9).
+  Horário padrão: 20:00 do dia; se já passou, o próximo horário livre (+15 min), os três no mesmo horário.
+
 Canal de histórias reais animadas (ciência, engenharia, história, invenções, desastres que ensinaram algo,
 "o detalhe que mudou tudo"). Bonecos 2D com volume, câmera de cinema, vozes geradas, legendas.
 
