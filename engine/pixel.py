@@ -415,7 +415,7 @@ def make_audio(seq, total, path, sfx_on=True):
 def render(d, seq, total, path, audio, vertical=False):
     A = avatar_frames(d.get('avatar', {}))
     cw, ch = (180, 320) if vertical else (320, 180)
-    S = 6; W, H = cw * S, ch * S
+    S = 8; W, H = cw * S, ch * S                  # 8x = 2560x1440 (YouTube usa codec melhor a partir de 1440p)
     cache = {}
     def bgimg(name, t):
         key = (name, int(t * 4))                      # cenário anima a 4 fps (jeitão retrô)
@@ -425,7 +425,7 @@ def render(d, seq, total, path, audio, vertical=False):
         return cache[key]
     nf = int(total * FPS)
     proc = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),
-                             '-i', '-', '-i', audio, '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p',
+                             '-i', '-', '-i', audio, '-c:v', 'libx264', '-preset', 'medium', '-tune', 'animation', '-crf', '14', '-pix_fmt', 'yuv420p',
                              '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', path], stdin=subprocess.PIPE)
     rng = np.random.default_rng(5); blinks = set()
     tb = 1.0
@@ -465,9 +465,9 @@ def render(d, seq, total, path, audio, vertical=False):
         # legenda
         prog = min(1.0, max(0.0, lt / max(0.1, L['dur'])))
         if vertical:
-            draw_caption(big, L['text'], prog, W // 2, int(H * 0.5), int(W * 0.86), 52, S, bottom=False)
+            draw_caption(big, L['text'], prog, W // 2, int(H * 0.5), int(W * 0.86), 52 * S // 6, S, bottom=False)
         else:
-            draw_caption(big, L['text'], prog, int(W * 0.62), int(H * 0.95), int(W * 0.68), 40, S)
+            draw_caption(big, L['text'], prog, int(W * 0.62), int(H * 0.95), int(W * 0.68), 40 * S // 6, S)
         # marca discreta do canal
         dd = ImageDraw.Draw(big); fm = fnt(FONTX, 26 if not vertical else 30)
         dd.text((W - fm.getlength(d['channel']) - 24, 18), d['channel'], font=fm, fill=(255, 255, 255, 160))

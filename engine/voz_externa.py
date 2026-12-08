@@ -7,7 +7,11 @@ from scipy.io import wavfile
 
 out = sys.argv[1]; paths = sys.argv[2:]
 vd = os.path.join(out, 'voice'); os.makedirs(vd, exist_ok=True)
-CHAIN = ('aresample=48000:resampler=soxr,highpass=f=70,equalizer=f=2800:t=q:w=1.4:g=1.5,'
+# voz da Cartesia vem a 24 kHz: corpo nos graves (150 Hz), menos "caixa" (400 Hz), presença (3 kHz),
+# um pouco de brilho sintético acima de 8 kHz (aexciter) e de-esser leve; compressão suave.
+CHAIN = ('aresample=48000:resampler=soxr:precision=28,highpass=f=70,afftdn=nr=6:nf=-50,'
+         'equalizer=f=150:t=q:w=1.0:g=2,equalizer=f=400:t=q:w=1.2:g=-2,equalizer=f=3000:t=q:w=1.4:g=2,'
+         'aexciter=freq=7500:amount=1.5:drive=4:blend=0,deesser=i=0.3,'
          'acompressor=threshold=-22dB:ratio=2.5:attack=8:release=120:makeup=2,'
          'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse')
 durs = {}
