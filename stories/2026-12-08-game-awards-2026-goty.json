@@ -1,0 +1,280 @@
+{
+ "slug": "game-awards-2026-goty",
+ "title": "GTA 6 indicado antes de sair",
+ "thumb_text": "GTA 6 indicado antes de sair",
+ "channel": "A Peça que Faltava",
+ "format": "pixel",
+ "avatar": {
+  "hairstyle": "shaved",
+  "beard": "full",
+  "glasses": "aviator",
+  "thick_brows": true,
+  "skin": [
+   196,
+   140,
+   104
+  ],
+  "hair": [
+   26,
+   20,
+   18
+  ],
+  "shirt": [
+   24,
+   24,
+   30
+  ],
+  "top": "zip",
+  "accent": [
+   255,
+   70,
+   160
+  ],
+  "headset": true
+ },
+ "voice": {
+  "provider": "speko-cartesia",
+  "voice_clone_id": "vc_7f48589f1c174050",
+  "provider_voice_id": "7d0a1565-4f11-4be6-8f32-3ac8a6c80c28"
+ },
+ "youtube": {
+  "title": "O GTA 6 foi indicado a jogo do ano… antes de sair",
+  "description": "O GTA 6 foi indicado a jogo do ano dois dias antes de chegar às lojas. Ousado? Bastante.\n\nO The Game Awards 2026 acontece nesta quinta, 10 de dezembro, no Peacock Theater, em Los Angeles, a partir das 21h30 (horário de Brasília), com transmissão gratuita em mais de 40 plataformas (YouTube, Twitch, TikTok, Steam, Disney+ e outras). Os seis indicados a jogo do ano: GTA 6, 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem e The Legend of Zelda: Ocarina of Time. O GTA 6 lidera com oito indicações; Control Resonant e Resident Evil Requiem vêm logo atrás, com seis cada. A votação do público no site oficial fecha na quarta, 9/12, às 23h (Brasília).\n\nVídeo de notícia com apresentador em pixel art; a voz é a do João Pedro, recriada por IA. Não usamos imagens dos jogos nem da premiação; os cenários são ilustrações originais.\n\nFontes:\nhttps://www.gameinformer.com/2026/11/17/here-are-the-nominees-for-the-game-awards-2026\nhttps://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced\nhttps://www.dexerto.com/gaming/the-game-awards-2026-3428374\nhttps://gamesbeat.com/?p=339337\nhttps://gamingroute.com/gaming-news-today-december-7-2026/\nhttps://thegamingreport.substack.com/p/the-gaming-report-sunday-december\n\nE você: quem leva o jogo do ano?\n\n#thegameawards #gta6 #jogodoano #games #goty",
+  "tags": [
+   "the game awards",
+   "the game awards 2026",
+   "tga 2026",
+   "jogo do ano",
+   "goty",
+   "gta 6",
+   "gta vi",
+   "resident evil requiem",
+   "control resonant",
+   "notícias de games",
+   "games"
+  ],
+  "short_title": "GTA 6 indicado a jogo do ano antes de sair? #shorts",
+  "short_description": "The Game Awards 2026 é nesta quinta (10/12, 21h30 de Brasília). GTA 6 lidera com 8 indicações. Apresentador em pixel art com a voz do João Pedro recriada por IA.\n\n#shorts #thegameawards #gta6 #goty",
+  "pinned_comment": "O que mais me pegou: o GTA 6 entrou na lista de jogo do ano dois dias antes de sair. Justo ou exagero? E quem você acha que leva: GTA 6, Resident Evil Requiem ou outro?"
+ },
+ "fontes": [
+  "https://www.gameinformer.com/2026/11/17/here-are-the-nominees-for-the-game-awards-2026",
+  "https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced",
+  "https://www.dexerto.com/gaming/the-game-awards-2026-3428374",
+  "https://gamesbeat.com/?p=339337",
+  "https://gamingroute.com/gaming-news-today-december-7-2026/",
+  "https://thegamingreport.substack.com/p/the-gaming-report-sunday-december"
+ ],
+ "pronounce": [
+  [
+   "Twitch",
+   "Tuítch"
+  ],
+  [
+   "GOTY",
+   "gôti"
+  ]
+ ],
+ "scenes": [
+  {
+   "bg": "neon",
+   "lines": [
+    {
+     "text": "Fala, galera! O GTA 6 foi indicado a jogo do ano… antes do público conseguir jogar.",
+     "show": {
+      "title": "JOGO DO ANO?",
+      "sub": "indicado antes de sair"
+     },
+     "sfx": "buzz",
+     "sfx_at": 1.6
+    },
+    {
+     "text": "Parece piada, mas é sério.",
+     "show": {
+      "pill": "é sério"
+     },
+     "sfx": "boing",
+     "sfx_at": 0.8
+    },
+    {
+     "text": "As indicações saíram no dia dezessete de novembro. O jogo só chegou no dia dezenove. Dois dias depois.",
+     "show": {
+      "compare": [
+       "17/11: indicado",
+       "19/11: lançado"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bg": "news",
+   "lines": [
+    {
+     "text": "Tô falando do The Game Awards, aquela premiação de games que todo fim de ano para a internet.",
+     "show": {
+      "title": "THE GAME AWARDS",
+      "sub": "edição 2026"
+     },
+     "sfx": "pop",
+     "sfx_at": 0.3
+    },
+    {
+     "text": "E a cerimônia é agora, nesta quinta, dia dez de dezembro.",
+     "show": {
+      "big": "10/12",
+      "sub": "quinta-feira"
+     },
+     "sfx": "chime",
+     "sfx_at": 0.4
+    },
+    {
+     "text": "É lá em Los Angeles, no Peacock Theater. No Brasil, começa às nove e meia da noite.",
+     "show": {
+      "pill": "21h30 (Brasília)"
+     }
+    },
+    {
+     "text": "E dá pra ver de graça, em mais de quarenta plataformas: YouTube, Twitch, TikTok, Steam… e até no Disney+.",
+     "show": {
+      "list": [
+       "40+ plataformas",
+       "YouTube, Twitch, TikTok",
+       "Steam, Disney+"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bg": "stats",
+   "lines": [
+    {
+     "text": "Agora, os indicados a jogo do ano. São seis.",
+     "show": {
+      "title": "JOGO DO ANO",
+      "sub": "os 6 indicados"
+     },
+     "sfx": "chime",
+     "sfx_at": 0.5
+    },
+    {
+     "text": "GTA 6, 007 First Light, Control Resonant…",
+     "show": {
+      "list": [
+       "GTA 6",
+       "007 First Light",
+       "Control Resonant"
+      ]
+     }
+    },
+    {
+     "text": "Phantom Blade Zero, Resident Evil Requiem… e Zelda: Ocarina of Time.",
+     "show": {
+      "list": [
+       "Phantom Blade Zero",
+       "Resident Evil Requiem",
+       "Zelda: Ocarina of Time"
+      ]
+     }
+    },
+    {
+     "text": "E o GTA 6 é quem mais tem indicação este ano: oito.",
+     "show": {
+      "big": "8",
+      "sub": "indicações do GTA 6"
+     },
+     "sfx": "chime",
+     "sfx_at": 0.6
+    },
+    {
+     "text": "Logo atrás vêm Control Resonant e Resident Evil Requiem, com seis cada.",
+     "show": {
+      "compare": [
+       "Control Resonant: 6",
+       "RE Requiem: 6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "lines": [
+    {
+     "text": "E a parte boa: você pode votar. A votação do público tá aberta no site oficial.",
+     "show": {
+      "pill": "vote no site oficial"
+     }
+    },
+    {
+     "text": "Mas corre, porque fecha na quarta, dia nove, às onze da noite no horário de Brasília.",
+     "show": {
+      "big": "09/12",
+      "sub": "votação fecha 23h (Brasília)"
+     },
+     "sfx": "thud",
+     "sfx_at": 0.8
+    },
+    {
+     "text": "Os indicados foram escolhidos por um júri de veículos de imprensa do mundo todo.",
+     "show": {
+      "pill": "júri global de imprensa"
+     }
+    }
+   ]
+  },
+  {
+   "bg": "neon",
+   "lines": [
+    {
+     "text": "Sinceramente? Indicar um jogo que o público ainda nem tinha jogado é, no mínimo, ousado.",
+     "show": {
+      "pill": "ousado, né?"
+     }
+    },
+    {
+     "text": "Mas com oito indicações, eu acho difícil tirar esse prêmio dele. Só que premiação sempre tem surpresa.",
+     "show": {
+      "compare": [
+       "favorito: GTA 6",
+       "surpresa?"
+      ]
+     },
+     "sfx": "boing",
+     "sfx_at": 1.5
+    },
+    {
+     "text": "E você? Quem leva o jogo do ano? Me conta aqui nos comentários. Valeu, e até a próxima!",
+     "show": {
+      "title": "E você?",
+      "sub": "quem leva o GOTY?"
+     },
+     "hold": 1.0
+    }
+   ]
+  }
+ ],
+ "short": [
+  0,
+  1,
+  2,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  12,
+  13,
+  15,
+  16,
+  17
+ ],
+ "thumb_lines": [
+  "GTA 6 indicado",
+  "a jogo do ano",
+  "(antes de sair)"
+ ]
+}
