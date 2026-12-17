@@ -1,0 +1,331 @@
+{
+ "slug": "kotor-tga-pagar",
+ "title": "O Game Awards cobrou pra mostrar Star Wars?",
+ "thumb_text": "Pagou pra ficar no Game Awards?",
+ "channel": "A Peça que Faltava",
+ "format": "pixel",
+ "avatar": {
+  "hairstyle": "shaved",
+  "beard": "full",
+  "glasses": "aviator",
+  "thick_brows": true,
+  "skin": [
+   196,
+   140,
+   104
+  ],
+  "hair": [
+   26,
+   20,
+   18
+  ],
+  "shirt": [
+   24,
+   24,
+   30
+  ],
+  "top": "zip",
+  "accent": [
+   255,
+   70,
+   160
+  ],
+  "headset": true
+ },
+ "voice": {
+  "provider": "speko-cartesia",
+  "voice_clone_id": "vc_7f48589f1c174050",
+  "provider_voice_id": "7d0a1565-4f11-4be6-8f32-3ac8a6c80c28"
+ },
+ "scenes": [
+  {
+   "bg": "neon",
+   "lines": [
+    {
+     "text": "Noite de quarta, véspera do Game Awards. O time do remake de KOTOR tá em Los Angeles… e o telefone toca.",
+     "show": {
+      "title": "VÉSPERA DO TGA",
+      "sub": "quarta, 9 de dezembro"
+     },
+     "sfx": "buzz",
+     "sfx_at": 3.0
+    },
+    {
+     "text": "Do outro lado, o Geoff Keighley, o dono do show. O recado: o trailer de vocês tá fora. E a saída que ele deu… custava dinheiro.",
+     "show": {
+      "big": "FORA DO SHOW",
+      "sub": "e a saída tinha preço"
+     },
+     "sfx": "thud",
+     "sfx_at": 3.4
+    },
+    {
+     "text": "Quem contou foi a Bloomberg, no dia dezesseis. E tem uma virada no final.",
+     "show": {
+      "pill": "Bloomberg, 16/12"
+     }
+    }
+   ]
+  },
+  {
+   "bg": "news",
+   "lines": [
+    {
+     "text": "Primeiro, o jogo. KOTOR é o RPG de Star Wars de dois mil e três. O remake foi anunciado em dois mil e vinte e um… e sumiu.",
+     "show": {
+      "list": [
+       "2003: o original",
+       "2021: remake anunciado",
+       "depois: silêncio"
+      ]
+     }
+    },
+    {
+     "text": "No meio do caminho, trocou de estúdio. Saiu da Aspyr e foi pra Saber Interactive.",
+     "show": {
+      "pill": "Aspyr → Saber"
+     },
+     "sfx": "whoosh",
+     "sfx_at": 1.6
+    },
+    {
+     "text": "E o Game Awards ia ser a grande volta. O último anúncio da noite, logo antes do jogo do ano.",
+     "show": {
+      "big": "O ÚLTIMO",
+      "sub": "o anúncio que fecha a noite"
+     },
+     "sfx": "chime",
+     "sfx_at": 2.0
+    },
+    {
+     "text": "A Saber levou desenvolvedores e dubladores pra Los Angeles. E o espaço no show era de graça.",
+     "show": {
+      "list": [
+       "desenvolvedores",
+       "dubladores",
+       "vaga de graça"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bg": "stats",
+   "lines": [
+    {
+     "text": "Só que, antes do show, o trailer apareceu na loja do Xbox. Vazou.",
+     "show": {
+      "big": "VAZOU",
+      "sub": "na loja do Xbox"
+     },
+     "sfx": "thud",
+     "sfx_at": 2.6,
+     "pause": 0.4
+    },
+    {
+     "text": "Aí veio a ligação. Segundo a Bloomberg, o Keighley disse que ia tirar o trailer do show.",
+     "show": {
+      "pill": "\"vai sair do show\""
+     }
+    },
+    {
+     "text": "Depois de uma conversa, a proposta: o trailer fica… se a Saber pagar. E cai pro penúltimo lugar.",
+     "show": {
+      "big": "PAGA E FICA",
+      "sub": "em penúltimo, segundo a Bloomberg"
+     },
+     "sfx": "buzz",
+     "sfx_at": 2.2
+    }
+   ]
+  },
+  {
+   "bg": "neon",
+   "lines": [
+    {
+     "text": "Lembra que eu falei da virada? O trailer passou no show, sim. Mas a pergunta é: alguém pagou?",
+     "show": {
+      "title": "ALGUÉM PAGOU?",
+      "sub": "o trailer passou no dia 10"
+     }
+    },
+    {
+     "text": "O chefe da Saber, Matthew Karch, falou pra Bloomberg: até agora, não pagaram nada.",
+     "show": {
+      "big": "NADA",
+      "sub": "até agora, diz a Saber"
+     },
+     "sfx": "boing",
+     "sfx_at": 2.4
+    },
+    {
+     "text": "Mas ele acha que dá pra chegar num acordo. Ou seja… a conta ainda pode chegar.",
+     "show": {
+      "pill": "a conta pode chegar"
+     }
+    },
+    {
+     "text": "E o Keighley? Não respondeu a Bloomberg.",
+     "show": {
+      "pill": "Keighley: sem resposta"
+     },
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "room",
+   "lines": [
+    {
+     "text": "E olha, dinheiro no Game Awards não é novidade. Segundo a Bloomberg, muita empresa paga pra ter trailer no show.",
+     "show": {
+      "pill": "trailer pago é comum"
+     }
+    },
+    {
+     "text": "Um espaço desses pode custar centenas de milhares de dólares. Já alguns dos maiores anúncios entram de graça.",
+     "show": {
+      "compare": [
+       "pago",
+       "de graça"
+      ]
+     },
+     "sfx": "pop",
+     "sfx_at": 1.8
+    }
+   ]
+  },
+  {
+   "bg": "neon",
+   "lines": [
+    {
+     "text": "Sinceramente? Tem os dois lados. Um show de surpresas perde a graça quando o final já vazou.",
+     "show": {
+      "pill": "o outro lado"
+     }
+    },
+    {
+     "text": "Mas cobrar na véspera, de quem tinha vaga de graça e já tava com o elenco na cidade… pra mim, isso pesa.",
+     "show": {
+      "big": "NA VÉSPERA?",
+      "sub": "pra mim, pesa"
+     },
+     "sfx": "thud",
+     "sfx_at": 1.4
+    },
+    {
+     "text": "E fica a dúvida: quando você vê um trailer lá, é o anúncio do ano… ou é só anúncio?",
+     "show": {
+      "compare": [
+       "anúncio do ano",
+       "só anúncio"
+      ]
+     }
+    },
+    {
+     "text": "Pra você: o Keighley tava certo ou passou do ponto? Me conta aqui.",
+     "show": {
+      "title": "E você?",
+      "sub": "certo ou passou do ponto?"
+     },
+     "hold": 1.0
+    }
+   ]
+  }
+ ],
+ "thumb_lines": [
+  "Pagar pra ficar",
+  "no Game Awards?",
+  "(diz a Bloomberg)"
+ ],
+ "youtube": {
+  "title": "Game Awards: o trailer de graça que virou cobrança",
+  "description": "O trailer do KOTOR Remake entrava de graça no Game Awards. Aí vazou na loja do Xbox, e o Geoff Keighley pediu pra Saber pagar pra manter, segundo a Bloomberg.\n\nNa véspera do The Game Awards 2026 (quarta, 9 de dezembro), o trailer do remake de Star Wars: Knights of the Old Republic apareceu antes da hora na loja do Xbox. Segundo reportagem de Jason Schreier na Bloomberg (16/12), o Keighley ligou pro time de marketing da Saber Interactive, que estava em Los Angeles, avisou que o trailer sairia do show e, depois de conversa, pediu que a Saber pagasse pra ele ficar, em penúltimo em vez de fechar a noite. O trailer passou no dia 10. O CEO da Saber, Matthew Karch, disse que até agora não pagaram nada e que acha que dá pra chegar num acordo. O Keighley não respondeu a Bloomberg.\n\n0:00 A ligação na véspera\n0:21 O que é o remake de KOTOR\n0:47 O vazamento e o pedido de dinheiro\n1:05 Alguém pagou?\n1:26 Trailer pago no Game Awards é comum?\n1:39 Minha opinião\n\nVídeo de notícia com apresentador em pixel art; a voz é a do João Pedro, recriada por IA. Não usamos imagens dos jogos; os cenários são ilustrações originais. Não é publicidade.\n\nFontes:\nhttps://www.invenglobal.com/articles/30088/keighley-asked-saber-to-pay-to-keep-leaked-kotor-remake-trailer-in-the-game-awards-bloomberg-reports\nhttps://www.talkesport.com/news/gaming/keighley-saber-pay-kotor-remake-trailer-game-awards/\nhttps://happygamer.com/geoff-keighley-leaked-kotor-trailer-saber-payment-198082/\nhttps://alternativanerd.com.br/games/remake-de-star-wars-kotor/\nhttps://twistedvoxel.com/kotor-remake-game-awards-trailer-leak/\nhttps://may4bewithyou.com/kotor-remake-nearly-pulled-from-the-game-awards-after-leak-bloomberg/\nhttps://www.nacionale.com/en/articles/was-kotor-remake-almost-pulled-from-game-awards-keighley-saber-pay-leak-report\nhttps://dotesports.com/star-wars/news/star-wars-kotor-remake-leak-trailer-game-awards-microsoft\nhttps://www.siliconera.com/star-wars-kotor-remake-appears-at-tga-2026/\n\nE você: o Keighley tava certo ou passou do ponto?\n\n#gameawards #kotor #starwars",
+  "tags": [
+   "kotor remake",
+   "kotor remake game awards",
+   "game awards 2026",
+   "the game awards",
+   "geoff keighley",
+   "saber interactive",
+   "star wars kotor",
+   "knights of the old republic",
+   "kotor trailer",
+   "trailer vazado",
+   "tga 2026",
+   "notícias de games",
+   "polêmica games"
+  ],
+  "short_title": "KOTOR vazou e o Game Awards pediu dinheiro #shorts",
+  "short_description": "Segundo a Bloomberg, o Geoff Keighley pediu pra Saber pagar pra manter o trailer vazado do KOTOR Remake no Game Awards. A Saber diz que até agora não pagou nada. Apresentador em pixel art com a voz do João Pedro recriada por IA.\n\n#shorts #gameawards #kotor #starwars",
+  "pinned_comment": "O que mais me pegou foi o timing: na véspera, com dublador e dev já em Los Angeles. Mas entendo o lado de quem perde a surpresa do fim do show. E você, ficava do lado de quem?",
+  "title_tests": [
+   "O Game Awards cobrou pra mostrar Star Wars?",
+   "KOTOR vazou e o Game Awards pediu dinheiro, diz Bloomberg"
+  ]
+ },
+ "fontes": [
+  "https://www.invenglobal.com/articles/30088/keighley-asked-saber-to-pay-to-keep-leaked-kotor-remake-trailer-in-the-game-awards-bloomberg-reports",
+  "https://www.talkesport.com/news/gaming/keighley-saber-pay-kotor-remake-trailer-game-awards/",
+  "https://happygamer.com/geoff-keighley-leaked-kotor-trailer-saber-payment-198082/",
+  "https://alternativanerd.com.br/games/remake-de-star-wars-kotor/",
+  "https://twistedvoxel.com/kotor-remake-game-awards-trailer-leak/",
+  "https://may4bewithyou.com/kotor-remake-nearly-pulled-from-the-game-awards-after-leak-bloomberg/",
+  "https://www.nacionale.com/en/articles/was-kotor-remake-almost-pulled-from-game-awards-keighley-saber-pay-leak-report",
+  "https://dotesports.com/star-wars/news/star-wars-kotor-remake-leak-trailer-game-awards-microsoft",
+  "https://www.siliconera.com/star-wars-kotor-remake-appears-at-tga-2026/"
+ ],
+ "pronounce": [
+  [
+   "KOTOR",
+   "Kótor"
+  ],
+  [
+   "Keighley",
+   "Kíli"
+  ],
+  [
+   "Saber",
+   "Sêiber"
+  ],
+  [
+   "Aspyr",
+   "Áspair"
+  ],
+  [
+   "Karch",
+   "Kártch"
+  ],
+  [
+   "Bloomberg",
+   "Blúmberg"
+  ],
+  [
+   "Xbox",
+   "Éksbox"
+  ],
+  [
+   "Game Awards",
+   "Guêim Auórds"
+  ],
+  [
+   "Star Wars",
+   "Star Uórs"
+  ],
+  [
+   "RPG",
+   "érre pê gê"
+  ]
+ ],
+ "short": [
+  0,
+  1,
+  7,
+  8,
+  9,
+  11,
+  13,
+  17,
+  19
+ ]
+}
